@@ -29,6 +29,8 @@ if (currentPage === "projects_and_examinations.html") {
 "quizzes/Quiz 1.png"
 "quizzes/Quiz 2.png"
 "quizzes/Quiz 3.png"
+"quizzes/Quiz 4.png"
+"quizzes/Quiz 5.png"
 
 const portfolioFiles = {
 
@@ -81,6 +83,20 @@ const portfolioFiles = {
         type: "image",
         date: "October 11, 2026",
         path: "quizzes/Long Quiz.png"
+    },
+
+    {
+        name: "First Semester: Quiz 4",
+        type: "image",
+        date: "November 29, 2026",
+        path: "quizzes/Quiz 4.png"
+    },
+
+    {
+        name: "First Semester: Quiz 5",
+        type: "image",
+        date: "November 29, 2026",
+        path: "quizzes/Quiz 5.png"
     }
 
     ],
