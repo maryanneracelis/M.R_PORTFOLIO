@@ -353,7 +353,9 @@ body {
 /* FILE PAGE */
 .files-main {
     min-height: calc(65vh - 40px);
-    padding: 3rem 5rem;
+    width: 100%;
+    min-width: 0;
+    padding: 3rem clamp(1rem, 5vw, 5rem);
 }
 
 /* FILE HEADING */
@@ -361,6 +363,7 @@ body {
     display: flex;
     align-items: center;
     justify-content: space-between;
+    min-width: 0;
     margin-bottom: 2rem;
 }
 
@@ -383,6 +386,7 @@ body {
     display: flex;
     align-items: center;
     gap: 15px;
+    min-width: 0;
 }
 
 .files-title p {
@@ -394,6 +398,8 @@ body {
     font-size: 2.5rem;
     color: #d8d7d7;
     font-weight: 700;
+    min-width: 0;
+    overflow-wrap: anywhere;
 }
 
 /* TOOLBAR */
@@ -412,12 +418,15 @@ body {
 /* FILE GRID */
 .file-grid {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 1rem;
+    width: 100%;
+    min-width: 0;
 }
 
 /* FILE CARD */
 .file-card {
+    min-width: 0;
     min-height: 190px;
     padding: 1rem;
     background: #070707;
@@ -448,9 +457,7 @@ body {
 .file-card h3 {
     font-size: 0.95rem;
     font-weight: 500;
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
+    overflow-wrap: anywhere;
     margin-bottom: 0.3rem;
 }
 
@@ -601,4 +608,38 @@ body {
 .viewer-mode input[type="file"] {
 
     display: none !important;
+}
+
+@media (max-width: 900px) {
+    .file-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .archive-header,
+    .front-header {
+        padding-right: 1rem;
+        padding-left: 1rem;
+    }
+
+    .files-title {
+        flex-wrap: wrap;
+        gap: 0.5rem;
+    }
+
+    .files-title h1 {
+        font-size: clamp(1.5rem, 7vw, 2rem);
+    }
+
+    .file-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .files-main img,
+    .files-main iframe,
+    .files-main embed,
+    .files-main object {
+        max-width: 100%;
+    }
 }
