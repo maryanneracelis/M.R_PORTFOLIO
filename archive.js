@@ -39,6 +39,7 @@ if (currentPage === "certificates.html") {
 "certificates/Topic 3 Performance Real-World Applications of Algorithms in Everyday Technology.pdf"
 "certificates/Topic 4 Graph Algorithms for Network Optimization Theory and Applications.pdf"
 "certificates/Topic 4 Neuroinclusive HCI in Higher Education.pdf"
+"certificates/Topic 2 Data Security Starts Here The Power of Encapsulation.pdf"
 
 /*QUIZZES*/
 "quizzes/Long Quiz.png"
@@ -157,8 +158,35 @@ const portfolioFiles = {
         type: "pdf",
         date: "November 13, 2026",
         path: "certificates/Topic 3 Evaluating User Satisfaction Through Usability Testing.pdf"
-        }
+        },
 
+        {
+        name: "COIL26-Bridge: Topic 2: Data Security Starts Here: The Power of Encapsulation",
+        type: "pdf",
+        date: "November 27, 2026",
+        path: "certificates/Topic 2 Data Security Starts Here The Power of Encapsulation.pdf"
+        },
+
+        {
+        name: "COIL26-Bridge: Topic 3: Performance Real-World Applications of Algorithms in Everyday Technology",
+        type: "pdf",
+        date: "December 2, 2026",
+        path: "certificates/Topic 3 Performance Real-World Applications of Algorithms in Everyday Technology.pdf"
+        },
+
+        {
+        name: "COIL26-Bridge: Topic 4: Graph Algorithms for Network Optimization Theory and Applications",
+        type: "pdf",
+        date: "December 2, 2026",
+        path: "certificates/Topic 4 Graph Algorithms for Network Optimization Theory and Applications.pdf"
+        },
+
+        {
+        name: "COIL26-Bridge: Topic 4: Graph Algorithms for Network Optimization Theory and Applications",
+        type: "pdf",
+        date: "December 2, 2026",
+        path: "certificates/Topic 4 Graph Algorithms for Network Optimization Theory and Applications.pdf"
+        }        
         
     ]
 };
