@@ -33,7 +33,12 @@ if (currentPage === "certificates.html") {
 "examinations/Midterm Examination.jpg"
 
 /*CERTIFICATES*/
-"certificates/Certificate-of-enrollment.pdf"
+"certificates/Topic 1 Human-Computer Interaction Fundamentals.pdf"
+"certificates/Topic 2 Design Thinking Designing for People.pdf"
+"certificates/Topic 3 Evaluating User Satisfaction Through Usability Testing.pdf"
+"certificates/Topic 3 Performance Real-World Applications of Algorithms in Everyday Technology.pdf"
+"certificates/Topic 4 Graph Algorithms for Network Optimization Theory and Applications.pdf"
+"certificates/Topic 4 Neuroinclusive HCI in Higher Education.pdf"
 
 /*QUIZZES*/
 "quizzes/Long Quiz.png"
@@ -134,12 +139,27 @@ const portfolioFiles = {
     certificates: [
 
         {
-        name: "Certificate of Enrollment",
+        name: "COIL26-Bridge: Topic 1: Human-Computer Interaction Fundamentals",
         type: "pdf",
-        date: "A.Y. 2026 - 2027",
-        path: "certificates/Certificate-of-enrollment.pdf"
+        date: "November 13, 2026",
+        path: "certificates/Topic 1 Human-Computer Interaction Fundamentals.pdf"
+        },
+
+        {
+        name: "COIL26-Bridge: Topic 2: Design Thinking Designing for People",
+        type: "pdf",
+        date: "November 13, 2026",
+        path: "certificates/Topic 2 Design Thinking Designing for People.pdf"
+        },
+
+        {
+        name: "COIL26-Bridge: Topic 3: Evaluating User Satisfaction Through Usability Testing",
+        type: "pdf",
+        date: "November 13, 2026",
+        path: "certificates/Topic 3 Evaluating User Satisfaction Through Usability Testing.pdf"
         }
 
+        
     ]
 };
 
