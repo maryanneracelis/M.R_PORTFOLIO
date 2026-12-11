@@ -10,8 +10,16 @@ if (currentPage === "quizzes.html") {
     currentCategory = "quizzes";
 }
 
-if (currentPage === "projects_and_examinations.html") {
-    currentCategory = "projects_and_examinations";
+if (currentPage === "examinations.html") {
+    currentCategory = "examinations";
+}
+
+if (currentPage === "projects.html") {
+    currentCategory = "projects";
+}
+
+if (currentPage === "certificates.html") {
+    currentCategory = "certificates";
 }
 
 
@@ -21,8 +29,11 @@ if (currentPage === "projects_and_examinations.html") {
 "activities/RACELIS_COMPREHENSIVE REPORT_DCIT26.pdf"
 "activities/RACELIS_COMPREHENSIVE INTERVIEW GUIDE.pdf"
 
-/*PROJECTS AND EXAMINATIONS*/
-"projects_and_examinations/Midterm Examination.jpg"
+/*EXAMINATIONS*/
+"examinations/Midterm Examination.jpg"
+
+/*CERTIFICATES*/
+"certificates/Certificate-of-enrollment.pdf"
 
 /*QUIZZES*/
 "quizzes/Long Quiz.png"
@@ -102,14 +113,31 @@ const portfolioFiles = {
     ],
     
 
-    /* PROJECTS & EXAMINATIONS */
-    projects_and_examinations: [
+    /* EXAMINATIONS */
+    examinations: [
 
         {
         name: "DCIT 26 Midterm Examination",
         type: "image",
         date: "October 10, 2026",
-        path: "projects_and_examinations/Midterm Examination.jpg"
+        path: "examinations/Midterm Examination.jpg"
+        }
+
+    ],
+
+
+    /* PROJECTS */
+    projects: [],
+
+
+    /* CERTIFICATES */
+    certificates: [
+
+        {
+        name: "Certificate of Enrollment",
+        type: "pdf",
+        date: "A.Y. 2026 - 2027",
+        path: "certificates/Certificate-of-enrollment.pdf"
         }
 
     ]

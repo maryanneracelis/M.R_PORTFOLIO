@@ -169,7 +169,9 @@ body {
 /* FOLDER CONTAINER */
 .folder-container {
     display: flex;
+    flex-wrap: wrap;
     gap: 2.5rem;
+    max-width: 960px;
     justify-content: center;
     align-items: center;
 }
