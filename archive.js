@@ -49,6 +49,9 @@ if (currentPage === "certificates.html") {
 "quizzes/Quiz 4.png"
 "quizzes/Quiz 5.png"
 
+/*PROJECTS*/
+"projects/G6_COMPILED FINAL PROJECT MODULE ACTIVITIES.pdf"
+
 const portfolioFiles = {
 
     /* ACTIVITIES */
@@ -133,7 +136,16 @@ const portfolioFiles = {
 
 
     /* PROJECTS */
-    projects: [],
+    projects: [
+
+        {
+        name: "G6_COMPILED FINAL PROJECT MODULE ACTIVITIES",
+        type: "pdf",
+        date: "December 12, 2026",
+        path: "projects/G6_COMPILED FINAL PROJECT MODULE ACTIVITIES.pdf"
+        }
+        
+    ],
 
 
     /* CERTIFICATES */
