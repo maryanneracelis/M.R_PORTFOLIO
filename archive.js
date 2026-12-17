@@ -51,6 +51,7 @@ if (currentPage === "certificates.html") {
 
 /*PROJECTS*/
 "projects/G6_COMPILED FINAL PROJECT MODULE ACTIVITIES.pdf"
+"projects/GROUP-6_FINAL-PROJECT-EVALUATION.pdf"
 
 const portfolioFiles = {
 
@@ -139,10 +140,17 @@ const portfolioFiles = {
     projects: [
 
         {
-        name: "G6_COMPILED FINAL PROJECT MODULE ACTIVITIES",
+        name: "GROUP#6 COMPILED FINAL PROJECT MODULE ACTIVITIES",
         type: "pdf",
-        date: "December 12, 2026",
+        date: "December 9, 2026",
         path: "projects/G6_COMPILED FINAL PROJECT MODULE ACTIVITIES.pdf"
+        }
+
+        {
+        name: "GROUP#6 FINAL-PROJECT EVALUATION",
+        type: "pdf",
+        date: "December 9, 2026",
+        path: "projects/GROUP-6_FINAL-PROJECT-EVALUATION.pdf"
         }
         
     ],
