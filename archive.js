@@ -144,7 +144,7 @@ const portfolioFiles = {
         type: "pdf",
         date: "December 9, 2026",
         path: "projects/G6_COMPILED FINAL PROJECT MODULE ACTIVITIES.pdf"
-        }
+        },
 
         {
         name: "GROUP#6 FINAL-PROJECT EVALUATION",
